@@ -1,0 +1,61 @@
+h1{
+    color: gold;
+    font-size: 4rem;
+    font-family: apple-system;
+}
+h2{
+    color: white;
+    font-size: 3rem;
+    font-family: apple-system;
+}
+h3{
+    color: black;
+}
+h4{
+    color: white;
+}
+body{
+    background-color: black;
+}
+.master{
+    background-color: gold;
+    display: grid;
+    gap: 7rem;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+}
+.welcome{
+    display: grid;
+    font-family: apple-system;
+    gap: 7rem;
+}
+p{
+    color: white;
+}
+ol{
+    color: white;
+}
+button{
+    background-color: blanchedalmond;
+    color: blue;
+    font-size: 1rem;
+    cursor: pointer;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+button:hover{
+    background-color: gold;
+    color: blue;
+    transition: 0.4s ease-in;
+}
+div h3{
+    color: white;
+}
+.master .child h3 a{
+    text-decoration: none;
+}
+div h2{
+    color: gold;
+}
+div h4{
+    color: gold;
+}
